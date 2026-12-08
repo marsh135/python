@@ -2,7 +2,8 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Coursework/Topics/P0_AboutMe" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Coursework/Topics/S1FinalProject" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/python" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/pythonAI" vcs="Git" />
   </component>
 </project>

@@ -4,14 +4,16 @@
     <content url="file://$MODULE_DIR$">
       <excludeFolder url="file://$MODULE_DIR$/G1TiCs/.venv" />
       <excludeFolder url="file://$MODULE_DIR$/tf_metal.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/ARCHIVE/TiCS2425/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/Coursework/AP-CSP/QoTD/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/Coursework/Topics/FrozenLake/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/Coursework/Topics/S1FinalProject/.venv" />
     </content>
-    <orderEntry type="jdk" jdkName="~/Documents/GitHub/python/tf_metal.venv" jdkType="Python SDK" />
+    <orderEntry type="jdk" jdkName="~/Documents/GitHub/python/.venv" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
   </component>
-  <component name="PackageRequirementsSettings" />
   <component name="PyDocumentationSettings">
     <option name="format" value="PLAIN" />
   </component>
-  <component name="ReSTService" />
-  <component name="TestRunnerService" />
 </module>
