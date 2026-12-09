@@ -8,10 +8,7 @@ out = "".join(mlist)
 print(out)
 if(out == ui):
     print("IS A PALINDROME")
-'''
-for i in range(len(ui)-1, -1 ,-1 ):
-    print(ui[i], end="")
-'''
+
 
 
 
